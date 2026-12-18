@@ -700,7 +700,7 @@ function buildLifers(records) {
     sspType: resolveColumn(records, ['SSP TYPE']),
     sspName: resolveColumn(records, ['SSP NAME']),
     sspSeen: resolveColumn(records, ['SSP SEEN?']),
-    range:   resolveColumn(records, ['SHORT RANGE']),
+    range:   resolveColumn(records, ['RANGE', 'SHORT RANGE']),   /* renamed from "SHORT RANGE" to "RANGE" */
     geo:     resolveColumn(records, ['GEO DISTINCT']),
     first:   resolveColumn(records, ['FIRST SIGHTING']),   /* short place name, e.g. "Hanalei NWR"; optional */
     photo:   resolveColumn(records, ['PHOTO']),   /* null until Photo/Audio are re-added; the filters and icons hide meanwhile */
